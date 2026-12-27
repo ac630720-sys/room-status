@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T13:26:00+08:00",
-  "active": [],
+  "updated_at": "2026-12-27T13:39:00+08:00",
+  "active": ["fox"],
   "legend": {
     "fox": "case-1",
     "owl": "case-2",
