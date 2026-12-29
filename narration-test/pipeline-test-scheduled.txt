@@ -1,0 +1,3 @@
+narration pipeline test
+leg: scheduled write
+at: 2026-12-30 00:30 CST
